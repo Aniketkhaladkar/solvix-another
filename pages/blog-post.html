@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Solvix Strategies Blog — In-depth articles on strategy, technology, and digital transformation.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<title>Article — Solvix Strategies</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div id="page-transition"></div>
+<canvas id="global3D"></canvas>
+<div id="cur"></div>
+<div id="cur-ring"></div>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="../index.html">Home</a>
+  <a href="../pages/about.html">About Us</a>
+  <a href="../pages/services.html">Services</a>
+  <a href="../pages/blog.html">Blog</a>
+  <a href="../pages/contact.html">Contact</a>
+</div>
+
+<nav id="nav">
+  <a href="../index.html" class="logo"><img src="../solvix-logo.png" alt="Solvix Strategies"></a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../pages/about.html">About Us</a></li>
+    <li><a href="../pages/services.html">Services</a></li>
+    <li><a href="../pages/blog.html" class="active-link">Blog</a></li>
+    <li><a href="../pages/contact.html" class="cta-nav">Contact →</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- POST HEADER -->
+<header class="post-header">
+  <div class="container post-header-inner">
+    <div class="post-breadcrumb">
+      <a href="../index.html">Home</a>
+      <span class="sep">›</span>
+      <a href="../pages/blog.html">Blog</a>
+      <span class="sep">›</span>
+      <span class="now" id="postCrumb">Article</span>
+    </div>
+    <span class="post-tag" id="postTag">Article</span>
+    <h1 class="post-title" id="postTitle">Loading…</h1>
+    <p class="post-excerpt" id="postExcerpt"></p>
+    <div class="post-meta">
+      <span class="post-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span id="postDate">—</span></span>
+      <span class="post-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span id="postReadTime">— min read</span></span>
+      <span class="post-meta-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span id="postAuthor">Solvix Editorial</span></span>
+    </div>
+  </div>
+</header>
+
+<!-- HERO IMAGE -->
+<div class="container">
+  <div class="post-hero reveal">
+    <img id="postImage" src="" alt="">
+  </div>
+</div>
+
+<!-- ARTICLE BODY -->
+<article class="post-article">
+  <div class="container">
+    <div class="post-body" id="postBody">
+      <p>Loading article…</p>
+    </div>
+
+    <!-- TAGS + SHARE -->
+    <div class="post-foot reveal">
+      <div class="post-foot-tags">
+        <span class="post-foot-label">Filed under</span>
+        <span class="post-foot-chip" id="postTagBottom">Article</span>
+      </div>
+      <div class="post-share">
+        <span class="post-foot-label">Share</span>
+        <a href="#" class="post-share-btn" data-share="linkedin" aria-label="Share on LinkedIn">in</a>
+        <a href="#" class="post-share-btn" data-share="twitter" aria-label="Share on Twitter">tw</a>
+        <a href="#" class="post-share-btn" data-share="copy" aria-label="Copy link">↗</a>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- RELATED POSTS -->
+<section class="post-related"><div class="container">
+  <div class="post-related-head reveal">
+    <div class="eyebrow">Keep Reading</div>
+    <h2 class="s-title">Related <span class="accent">articles</span></h2>
+  </div>
+  <div class="blog-grid" id="relatedGrid" style="grid-template-columns:repeat(3,1fr);">
+    <!-- Filled by JS -->
+  </div>
+</div></section>
+
+<!-- CTA -->
+<section class="cta-section"><div class="cta-bg"></div><div class="cta-glow"></div><div class="container" style="position:relative;z-index:2"><div class="cta-box reveal">
+  <div class="eyebrow">Want more like this?</div>
+  <h2>Let's build<br><em style="color:var(--c2);font-style:italic">something great.</em></h2>
+  <p>Book a free consultation — we'll map out a strategy tailored to your business.</p>
+  <div class="cta-btns">
+    <a href="../pages/contact.html" class="btn-fire">Schedule Free Consultation ↗</a>
+    <a href="tel:+919403625528" class="btn-outline">Call Us Today</a>
+  </div>
+</div></div></section>
+
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="f-logo"><img src="../solvix-logo.png" alt="Solvix Strategies"></div>
+        <p class="f-desc">Pune-based consultancy dedicated to empowering businesses with innovative technology, strategic growth consulting, and effective digital solutions.</p>
+        <div class="f-social"><a href="#" class="soc">in</a><a href="#" class="soc">tw</a><a href="#" class="soc">fb</a><a href="#" class="soc">ig</a></div>
+      </div>
+      <div class="footer-col"><h5>Services</h5>
+        <div class="f-svc-group">
+          <div class="f-svc-sub">Solvix Strategies</div>
+          <ul>
+            <li><a href="../pages/services.html">Business Analysis</a></li>
+            <li><a href="../pages/services.html">Brand Design</a></li>
+            <li><a href="../pages/services.html">Content &amp; Marketing</a></li>
+            <li><a href="../pages/services.html">Video Production</a></li>
+          </ul>
+        </div>
+        <div class="f-svc-group">
+          <div class="f-svc-sub">Solvix Tek</div>
+          <ul>
+            <li><a href="../pages/services.html">Product Development</a></li>
+            <li><a href="../pages/services.html">IT Services</a></li>
+            <li><a href="../pages/services.html">R&amp;D</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-col"><h5>Company</h5><ul>
+        <li><a href="../pages/about.html">About Us</a></li>
+        <li><a href="../pages/blog.html">Blog</a></li>
+        <li><a href="../pages/contact.html">Contact</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Contact</h5><ul>
+        <li><a href="mailto:solvixstrategies@gmail.com">solvixstrategies@gmail.com</a></li>
+        <li><a href="tel:+919403625528">+91 94036 25528</a></li>
+        <li><a href="tel:+917387387489">+91 73873 87489</a></li>
+        <li><a href="#">Pune, Maharashtra, India</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p class="f-copy">© Solvix Strategies 2025. All rights reserved.</p>
+      <div class="f-legal"><a href="../pages/privacy.html">Privacy Policy</a><a href="../pages/terms.html">Terms of Service</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/blog-data.js"></script>
+<script>
+(function(){
+  const params = new URLSearchParams(window.location.search);
+  const id = parseInt(params.get('id'), 10) || 1;
+  const post = (typeof BLOG_POSTS !== 'undefined' && BLOG_POSTS.find(p => p.id === id)) || BLOG_POSTS[0];
+  if (!post) return;
+
+  // Populate header
+  document.title = post.title + ' — Solvix Strategies';
+  document.getElementById('postCrumb').textContent = post.title;
+  document.getElementById('postTag').textContent = post.tag;
+  document.getElementById('postTagBottom').textContent = post.tag;
+  document.getElementById('postTitle').textContent = post.title;
+  document.getElementById('postExcerpt').textContent = post.excerpt;
+  document.getElementById('postDate').textContent = post.date;
+  document.getElementById('postReadTime').textContent = post.readTime;
+  document.getElementById('postAuthor').textContent = post.author;
+  const img = document.getElementById('postImage');
+  img.src = post.image;
+  img.alt = post.title;
+  document.getElementById('postBody').innerHTML = post.body;
+
+  // Related posts (other 3 most recent, excluding current)
+  const related = BLOG_POSTS.filter(p => p.id !== post.id).slice(0, 3);
+  const relGrid = document.getElementById('relatedGrid');
+  relGrid.innerHTML = related.map(p => `
+    <article class="blog-card reveal">
+      <a href="./blog-post.html?id=${p.id}" style="text-decoration:none;color:inherit;display:block;">
+        <div class="blog-card-img">
+          <img src="${p.image}" alt="${p.title}">
+          <div class="blog-date">${p.date}</div>
+        </div>
+        <div class="blog-card-body">
+          <span class="blog-tag">${p.tag}</span>
+          <h3>${p.title}</h3>
+          <p>${p.excerpt}</p>
+          <span class="blog-read">Read More →</span>
+        </div>
+      </a>
+    </article>
+  `).join('');
+
+  // Share buttons
+  const url = encodeURIComponent(window.location.href);
+  const text = encodeURIComponent(post.title + ' — Solvix Strategies');
+  document.querySelectorAll('.post-share-btn').forEach(btn => {
+    btn.addEventListener('click', e => {
+      e.preventDefault();
+      const type = btn.dataset.share;
+      if (type === 'linkedin') {
+        window.open('https://www.linkedin.com/sharing/share-offsite/?url=' + url, '_blank', 'noopener');
+      } else if (type === 'twitter') {
+        window.open('https://twitter.com/intent/tweet?text=' + text + '&url=' + url, '_blank', 'noopener');
+      } else if (type === 'copy') {
+        navigator.clipboard.writeText(window.location.href).then(() => {
+          const orig = btn.textContent;
+          btn.textContent = '✓';
+          setTimeout(() => btn.textContent = orig, 1500);
+        });
+      }
+    });
+  });
+})();
+</script>
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

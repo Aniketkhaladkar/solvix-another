@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="About Solvix Strategies — Pune-based consultancy empowering businesses with innovative technology and strategic growth consulting.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<title>About Us — Solvix Strategies</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div id="page-transition"></div>
+<canvas id="global3D"></canvas>
+<div id="cur"></div>
+<div id="cur-ring"></div>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="../index.html">Home</a>
+  <a href="../pages/about.html">About Us</a>
+  <a href="../pages/services.html">Services</a>
+  <a href="../pages/blog.html">Blog</a>
+  <a href="../pages/contact.html">Contact</a>
+</div>
+
+<nav id="nav">
+  <a href="../index.html" class="logo"><img src="../solvix-logo.png" alt="Solvix Strategies"></a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../pages/about.html" class="active-link">About Us</a></li>
+    <li><a href="../pages/services.html">Services</a></li>
+    <li><a href="../pages/blog.html">Blog</a></li>
+    <li><a href="../pages/contact.html" class="cta-nav">Contact →</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- ABOUT — RICH HERO -->
+<section class="about-hero">
+  <div class="about-hero-bg"></div>
+  <div class="about-hero-inner">
+    <div class="ah-breadcrumb">
+      <a href="../index.html">Home</a>
+      <span class="sep">›</span>
+      <span class="now">About Us</span>
+    </div>
+
+    <div class="ah-grid">
+      <!-- LEFT — content -->
+      <div class="ah-left reveal">
+        <div class="ah-eyebrow">Who We Are — Solvix Strategies</div>
+        <h1 class="ah-title">A consultancy in <em>two divisions</em>, built for businesses that want to grow.</h1>
+        <p class="ah-lead">We're a <strong>Pune-based consultancy</strong> empowering ambitious companies with innovative technology, strategic growth and effective digital solutions. From brand systems and content engines to engineered products and applied R&amp;D — we partner, build, and grow alongside every client across <strong>Solvix Strategies</strong> and <strong>Solvix Tek</strong>.</p>
+
+        <div class="ah-stats-inline">
+          <div class="ah-stat-item"><span class="num">500<sup>+</sup></span><span class="l">Projects shipped</span></div>
+          <div class="ah-stat-item"><span class="num">98<sup>%</sup></span><span class="l">Client satisfaction</span></div>
+          <div class="ah-stat-item"><span class="num">50<sup>+</sup></span><span class="l">Specialists</span></div>
+          <div class="ah-stat-item"><span class="num">02</span><span class="l">Divisions</span></div>
+        </div>
+
+        <div class="ah-btns">
+          <a href="../pages/contact.html" class="btn-fire">Let's Collaborate ↗</a>
+          <a href="../pages/services.html" class="btn-outline">Our Services</a>
+        </div>
+      </div>
+
+      <!-- RIGHT — image collage with floating badges -->
+      <div class="ah-right reveal rd1">
+        <div class="ah-img ah-img-a"><img src="../images/About_us_hero.jpeg" alt="Solvix Strategies team"></div>
+        <div class="ah-img ah-img-b"><img src="https://images.pexels.com/photos/7580638/pexels-photo-7580638.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Strategy session"></div>
+
+        <div class="ah-badge ah-badge-since">
+          <span class="ah-badge-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15 9 22 9.5 17 14.5 18.5 22 12 18.5 5.5 22 7 14.5 2 9.5 9 9 12 2"/></svg></span>
+          <div>
+            <div class="ah-badge-l">Trusted by</div>
+            <div class="ah-badge-v">500+ businesses</div>
+          </div>
+        </div>
+
+        <div class="ah-badge ah-badge-loc">
+          <span class="ah-badge-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+          <div>
+            <div class="ah-badge-l">Headquartered in</div>
+            <div class="ah-badge-v">Pune, Maharashtra</div>
+          </div>
+        </div>
+
+        <div class="ah-badge ah-badge-trust">
+          <span class="ah-badge-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+          <div>
+            <div class="ah-badge-l">Two specialist</div>
+            <div class="ah-badge-v">Strategies + Tek teams</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTACT FACTS STRIP -->
+    <div class="ah-facts reveal">
+      <div class="ah-fact">
+        <span class="ah-fact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+        <span class="ah-fact-tag">01 — Headquarters</span>
+        <div class="ah-fact-v">Pune, Maharashtra</div>
+        <div class="ah-fact-v">Delhi, India</div>
+        <div class="ah-fact-l">India — serving clients globally</div>
+      </div>
+      <div class="ah-fact">
+        <span class="ah-fact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span>
+        <span class="ah-fact-tag">02 — Email</span>
+        <div class="ah-fact-v"><a href="mailto:solvixstrategies@gmail.com">solvixstrategies<br>@gmail.com</a></div>
+        <div class="ah-fact-l">Reply within 24 hours</div>
+      </div>
+      <div class="ah-fact">
+        <span class="ah-fact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+        <span class="ah-fact-tag">03 — Call Us</span>
+        <div class="ah-fact-v"><a href="tel:+919403625528">+91 94036 25528</a></div>
+        <div class="ah-fact-l"><a href="tel:+917387387489">+91 73873 87489</a></div>
+      </div>
+      <div class="ah-fact">
+        <span class="ah-fact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+        <span class="ah-fact-tag">04 — Working Hours</span>
+        <div class="ah-fact-v">Mon — Sat</div>
+        <div class="ah-fact-l">09:00 – 17:00 IST</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARALLAX BLOCK -->
+<div class="container">
+  <div class="parallax-block reveal" style="background-image:url('../images/About_quote.jpeg');">
+    <div class="parallax-inner">
+      <h3>"Marketing · Advertising · Promotion — we turn strategy into measurable growth."</h3>
+    </div>
+  </div>
+</div>
+
+<!-- LIVE PROCESS PIPELINE -->
+<section class="live-process">
+  <div class="container">
+    <div class="lp-head reveal">
+      <div class="lp-live-badge"><span class="lp-pulse"></span>Active Process Pipeline</div>
+      <div class="eyebrow" style="justify-content:center;">Work Process</div>
+      <h2 class="s-title">Our work methodology for <span class="accent">growing your business</span></h2>
+      <p>A transparent, structured pipeline — every engagement runs through these four phases. You always know which phase you're in, what's shipping next, and what success looks like.</p>
+    </div>
+
+    <div class="lp-pipeline">
+      <div class="lp-spine"></div>
+
+      <div class="lp-step reveal">
+        <div class="lp-node">01</div>
+        <div class="lp-card">
+          <div class="lp-meta">
+            <span class="lp-phase-tag">Phase 01</span>
+            
+            <span class="lp-time" style="background:rgba(58,168,107,.1);color:#3aa86b;border:1px solid rgba(58,168,107,.25);"><span class="lp-status-dot"></span>Discovery</span>
+          </div>
+          <h4>Understand &amp; Define</h4>
+          <p>Deep initial consultation and needs assessment to understand your business, its constraints, its real goals — and what success actually looks like at the end.</p>
+          <ul class="lp-list">
+            <li>Stakeholder interviews &amp; needs assessment across leadership and operators</li>
+            <li>Competitive landscape audit and market positioning review</li>
+            <li>Goal &amp; success-metric alignment workshop with decision-makers</li>
+          </ul>
+          <div class="lp-tag-row">
+            <span class="lp-tag">Discovery</span>
+            <span class="lp-tag">Research</span>
+            <span class="lp-tag">Workshops</span>
+            <span class="lp-tag">Diagnostics</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="lp-step reveal rd1">
+        <div class="lp-node">02</div>
+        <div class="lp-card">
+          <div class="lp-meta">
+            <span class="lp-phase-tag">Phase 02</span>
+            <!-- <span class="lp-time"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Week 3 – 4</span> -->
+            <span class="lp-time" style="background:rgba(58,168,107,.1);color:#3aa86b;border:1px solid rgba(58,168,107,.25);"><span class="lp-status-dot"></span>Planning</span>
+          </div>
+          <h4>Strategize &amp; Plan</h4>
+          <p>A tailored roadmap and custom solutions — never generic templates. Strategies aligned with your systems, your team's capacity, and your customer journey.</p>
+          <ul class="lp-list">
+            <li>Sequenced roadmap with milestones, owners and measurable outcomes</li>
+            <li>Tech stack &amp; architecture decisions (where Solvix Tek is involved)</li>
+            <li>Risk register, dependency mapping and contingency planning</li>
+          </ul>
+          <div class="lp-tag-row">
+            <span class="lp-tag">Strategy</span>
+            <span class="lp-tag">Architecture</span>
+            <span class="lp-tag">Roadmap</span>
+            <span class="lp-tag">Risk</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="lp-step reveal rd2">
+        <div class="lp-node">03</div>
+        <div class="lp-card">
+          <div class="lp-meta">
+            <span class="lp-phase-tag">Phase 03</span>
+            <!-- <span class="lp-time"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Week 5+</span> -->
+            <span class="lp-time" style="background:rgba(58,168,107,.1);color:#3aa86b;border:1px solid rgba(58,168,107,.25);"><span class="lp-status-dot"></span>Live build</span>
+          </div>
+          <h4>Execute &amp; Iterate</h4>
+          <p>Agile sprints with weekly demos and shared visibility. You see progress in real time, give feedback continuously, and approve every milestone before we move on.</p>
+          <ul class="lp-list">
+            <li>Iterative sprints with end-of-week demos and shared backlog</li>
+            <li>Continuous QA, code review and design critique built into the cycle</li>
+            <li>Real-time client visibility through a shared dashboard, not weekly emails</li>
+          </ul>
+          <div class="lp-tag-row">
+            <span class="lp-tag">Sprints</span>
+            <span class="lp-tag">QA</span>
+            <span class="lp-tag">Demos</span>
+            <span class="lp-tag">Delivery</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="lp-step reveal rd3">
+        <div class="lp-node">04</div>
+        <div class="lp-card">
+          <div class="lp-meta">
+            <span class="lp-phase-tag">Phase 04</span>
+            <!-- <span class="lp-time"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Ongoing</span> -->
+            <span class="lp-time" style="background:rgba(58,168,107,.1);color:#3aa86b;border:1px solid rgba(58,168,107,.25);"><span class="lp-status-dot"></span>Active support</span>
+          </div>
+          <h4>Monitor &amp; Support</h4>
+          <p>Smooth launch with monitoring, analytics and a clear escalation path. We don't disappear at delivery — we stay engaged, gather feedback, and refine for long-term success.</p>
+          <ul class="lp-list">
+            <li>Production launch with monitoring, alerting and incident response in place</li>
+            <li>Post-launch analytics review &amp; optimisation cycles every 4 – 6 weeks</li>
+            <li>Long-term maintenance, evolution and growth advisory on retainer</li>
+          </ul>
+          <div class="lp-tag-row">
+            <span class="lp-tag">Launch</span>
+            <span class="lp-tag">Analytics</span>
+            <span class="lp-tag">Optimisation</span>
+            <span class="lp-tag">Retainer</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TWO DIVISIONS — STRUCTURE -->
+<section class="index-section">
+  <div class="container">
+    <div class="reveal" style="max-width:760px;">
+      <div class="eyebrow">How We're Structured</div>
+      <h2 class="s-title">One company, <span class="accent">two divisions</span></h2>
+      <p style="margin-top:1rem;font-size:1rem;line-height:1.75;">We deliberately separated the creative-and-commercial work from the engineering-and-product work. Each division runs its own specialist team with its own rhythm, talent pool, and success metrics — tightly aligned at the leadership level, so a brand engagement can hand off cleanly to a product build, and a research prototype can be wrapped in a brand the same week it ships.</p>
+    </div>
+    <div class="index-list">
+      <div class="index-row reveal"><div class="idx-num">01</div><div class="idx-ttl">Solvix Strategies</div><div class="idx-desc">Business analysis, brand design, content &amp; marketing, video production — the commercial-creative arm.</div><div class="idx-arr">→</div></div>
+      <div class="index-row reveal"><div class="idx-num">02</div><div class="idx-ttl">Solvix Tek</div><div class="idx-desc">Product development, IT services and applied R&amp;D — the engineering-and-technology arm.</div><div class="idx-arr">→</div></div>
+    </div>
+    <div class="reveal" style="margin-top:2.5rem;">
+      <a href="../pages/services.html" class="btn-outline">Explore Both Divisions ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM — ORG TREE -->
+<section class="team-tree-section"><div class="container">
+  <div class="reveal" style="text-align:center;max-width:760px;margin:0 auto;">
+    <div class="eyebrow" style="justify-content:center;">Our Team</div>
+    <h2 class="s-title">The minds behind <span class="accent">Solvix</span></h2>
+    <p style="margin-top:1rem;font-size:1rem;line-height:1.75;">A flat structure with clear ownership — leadership, management, and the specialists who do the actual work. Each layer is reachable, and decisions don't bottleneck at the top.</p>
+  </div>
+
+  <div class="team-tree">
+
+    <!-- ROW 1 — DIRECTORS -->
+    <div class="tt-row tt-row-1 reveal">
+      <div class="tt-row-label">Directors — Leadership</div>
+      <div class="tt-row-cards">
+        <div class="tt-card tt-card-lg">
+          <div class="tt-photo"><img src="../images/Sahil_sir_img.jpeg" alt="Nishikant Sharma"></div>
+          <div class="tt-info">
+            <span class="tt-tag">Founder &amp; Director</span>
+            <h4>Sahil Sawant</h4>
+            <span class="tt-designation">Strategy &amp; Operations</span>
+            <div class="tt-contact">
+              <a href="mailto:solvixss@gmail.com" class="tt-info-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>solvixss@gmail.com</a>
+              <a href="tel:+919403625528" class="tt-info-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+91 94036 25528</a>
+            </div>
+          </div>
+        </div>
+        <div class="tt-card tt-card-lg">
+          <div class="tt-photo"><img src="../images/nishikant sir photo.jpeg" alt="Aditya Kapoor"></div>
+          <div class="tt-info">
+            <span class="tt-tag">Co-Founder &amp; Director</span>
+            <h4>Nishikant Bhoyar</h4>
+            <span class="tt-designation">Technology &amp; Product</span>
+            <div class="tt-contact">
+              <a href="mailto:solvixnb@gmail.com" class="tt-info-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>solvixnb@gmail.com</a>
+              <a href="tel:+917387387489" class="tt-info-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+91 73873 87489</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tt-connector"></div>
+
+    <!-- ROW 2 — MANAGER + TEAM LEAD (side by side) -->
+    <div class="tt-row tt-row-2 reveal rd1">
+      <div class="tt-row-label">Management &amp; Team Lead</div>
+      <div class="tt-row-cards">
+        <div class="tt-card tt-card-md">
+          <div class="tt-photo"><img src="../images/Siddhi_maam_image.jpeg" alt="Siddhi Molavade"></div>
+          <div class="tt-info">
+            <span class="tt-tag">General Manager</span>
+            <h4>Siddhi Molavade</h4>
+            <span class="tt-designation">Solvix Strategies</span>
+            <div class="tt-contact">
+              <a href="mailto:solvixsm@gmail.com" class="tt-info-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>solvixsm@gmail.com</a>
+              <a href="tel:+919067355955" class="tt-info-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+91 90673 55955</a>
+            </div>
+          </div>
+        </div>
+        <div class="tt-card tt-card-md">
+          <div class="tt-photo"><img src="../images/Tanvi_Maam_image.jpeg" alt="Tanvi Daine"></div>
+          <div class="tt-info">
+            <span class="tt-tag">Team Lead</span>
+            <h4>Tanvi Daine</h4>
+            <span class="tt-designation">Solvix Strategies</span>
+            <div class="tt-contact">
+              <a href="mailto:solvixtd@gmail.com" class="tt-info-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>solvixtd@gmail.com</a>
+              <a href="tel:+919730034732" class="tt-info-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+91 97300 34732</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FAN-OUT CONNECTOR (team lead → 6 specialists) -->
+    <!-- <div class="tt-row tt-row-4 reveal rd2">
+      <div class="tt-fanout">
+        <div class="tt-fanout-bar"></div>
+        <div class="tt-fanout-stubs"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+      </div>
+      <div class="tt-row-label">Specialists &amp; Crew</div>
+      <div class="tt-row-cards">
+        <div class="tt-card tt-card-sm">
+          <div class="tt-photo"><img src="../images/Ajay_sir_image.jpeg" alt="Neha Kulkarni"></div>
+          <div class="tt-info">
+            <h4>Neha Kulkarni</h4>
+            <span class="tt-designation">UI/UX Designer</span>
+          </div>
+        </div>
+        <div class="tt-card tt-card-sm">
+          <div class="tt-photo"><img src="https://images.pexels.com/photos/7581113/pexels-photo-7581113.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Divya Nair"></div>
+          <div class="tt-info">
+            <h4>Divya Nair</h4>
+            <span class="tt-designation">Content Strategist</span>
+          </div>
+        </div>
+        <div class="tt-card tt-card-sm">
+          <div class="tt-photo"><img src="https://images.pexels.com/photos/16323580/pexels-photo-16323580.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Arjun Sharma"></div>
+          <div class="tt-info">
+            <h4>Arjun Sharma</h4>
+            <span class="tt-designation">Full-Stack Developer</span>
+          </div>
+        </div>
+        <div class="tt-card tt-card-sm">
+          <div class="tt-photo"><img src="https://images.pexels.com/photos/7580824/pexels-photo-7580824.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Ananya Iyer"></div>
+          <div class="tt-info">
+            <h4>Ananya Iyer</h4>
+            <span class="tt-designation">Marketing Specialist</span>
+          </div>
+        </div>
+        <div class="tt-card tt-card-sm">
+          <div class="tt-photo"><img src="https://images.pexels.com/photos/7580766/pexels-photo-7580766.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Rahul Verma"></div>
+          <div class="tt-info">
+            <h4>Rahul Verma</h4>
+            <span class="tt-designation">Brand Designer</span>
+          </div>
+        </div>
+        <div class="tt-card tt-card-sm">
+          <div class="tt-photo"><img src="https://images.pexels.com/photos/7580643/pexels-photo-7580643.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Vikram Joshi"></div>
+          <div class="tt-info">
+            <h4>Vikram Joshi</h4>
+            <span class="tt-designation">Video Producer</span>
+          </div>
+        </div>
+      </div>
+    </div> -->
+
+  </div>
+</div></section>
+
+<!-- CORAL CTA -->
+<section class="cta-section"><div class="cta-bg"></div><div class="cta-glow"></div><div class="container" style="position:relative;z-index:2"><div class="cta-box reveal">
+  <div class="eyebrow">Let's Work Together</div>
+  <h2>Ready to grow with<br><em style="color:var(--c2);font-style:italic">Solvix Strategies?</em></h2>
+  <p>Book a free consultation — our team will map out a strategy tailored to your business.</p>
+  <div class="cta-btns">
+    <a href="../pages/contact.html" class="btn-fire">Schedule Free Consultation ↗</a>
+    <a href="tel:+919403625528" class="btn-outline">Call Us Today</a>
+  </div>
+</div></div></section>
+
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="f-logo"><img src="../solvix-logo.png" alt="Solvix Strategies"></div>
+        <p class="f-desc">Pune-based consultancy dedicated to empowering businesses with innovative technology, strategic growth consulting, and effective digital solutions.</p>
+        <div class="f-social"><a href="#" class="soc">in</a><a href="#" class="soc">tw</a><a href="#" class="soc">fb</a><a href="#" class="soc">ig</a></div>
+      </div>
+      <div class="footer-col"><h5>Services</h5>
+        <div class="f-svc-group">
+          <div class="f-svc-sub">Solvix Strategies</div>
+          <ul>
+            <li><a href="../pages/services.html">Business Analysis</a></li>
+            <li><a href="../pages/services.html">Brand Design</a></li>
+            <li><a href="../pages/services.html">Content &amp; Marketing</a></li>
+            <li><a href="../pages/services.html">Video Production</a></li>
+          </ul>
+        </div>
+        <div class="f-svc-group">
+          <div class="f-svc-sub">Solvix Tek</div>
+          <ul>
+            <li><a href="../pages/services.html">Product Development</a></li>
+            <li><a href="../pages/services.html">IT Services</a></li>
+            <li><a href="../pages/services.html">R&amp;D</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-col"><h5>Company</h5><ul>
+        <li><a href="../pages/about.html">About Us</a></li>
+        <li><a href="../pages/blog.html">Blog</a></li>
+        <li><a href="../pages/contact.html">Contact</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Contact</h5><ul>
+        <li><a href="mailto:solvixstrategies@gmail.com">solvixstrategies@gmail.com</a></li>
+        <li><a href="tel:+919403625528">+91 94036 25528</a></li>
+        <li><a href="tel:+917387387489">+91 73873 87489</a></li>
+        <li><a href="#">Pune, Maharashtra, India</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p class="f-copy">© Solvix Strategies 2025. All rights reserved.</p>
+      <div class="f-legal"><a href="../pages/privacy.html">Privacy Policy</a><a href="../pages/terms.html">Terms of Service</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

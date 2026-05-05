@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Solvix Strategies — We Don't Just Consult, We grow Together. Pune-based consultancy for strategy, technology and digital transformation.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<title>Home — Solvix Strategies</title>
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<div id="page-transition"></div>
+<canvas id="global3D"></canvas>
+<div id="cur"></div>
+<div id="cur-ring"></div>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="./index.html">Home</a>
+  <a href="./pages/about.html">About Us</a>
+  <a href="./pages/services.html">Services</a>
+  <a href="./pages/blog.html">Blog</a>
+  <a href="./pages/contact.html">Contact</a>
+</div>
+
+<nav id="nav">
+  <a href="./index.html" class="logo"><img src="./solvix-logo.png" alt="Solvix Strategies"></a>
+  <ul class="nav-links">
+    <li><a href="./index.html" class="active-link">Home</a></li>
+    <li><a href="./pages/about.html">About Us</a></li>
+    <li><a href="./pages/services.html">Services</a></li>
+    <li><a href="./pages/blog.html">Blog</a></li>
+    <li><a href="./pages/contact.html" class="cta-nav">Contact →</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-pill"><div class="pill-dot">✦</div>We know what we're doing</div>
+      <h1 class="hero-h1">We Don't Just<br>Consult, We grow<br><span class="grad-text">Together</span></h1>
+      <p class="hero-sub">We appreciate your trust on us. We feel responsible to deliver the best outcome in every projects we do as an agency.</p>
+      <div class="hero-btns">
+        <a href="./pages/contact.html" class="btn-fire">Let's Collaborate ↗</a>
+        <a href="./pages/services.html" class="btn-outline">Our Services</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-cards">
+        <div class="hero-card c-a"><img src="https://images.pexels.com/photos/7580638/pexels-photo-7580638.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Team at work"></div>
+        <div class="hero-card c-b"><img src="https://images.pexels.com/photos/7580824/pexels-photo-7580824.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Strategy session"></div>
+        <div class="hero-card c-c"><img src="../images/Sahil_sir_RD.jpeg" alt="Analytics"></div>
+      </div>
+      <div class="hbadge hb1"><div class="mini-avs"><div class="mav">AJ</div><div class="mav">GG</div><div class="mav">JA</div><div class="mav">+</div></div><div class="badge-n green">500+</div><div class="badge-l">Customers trust in us</div></div>
+      <div class="hbadge hb2"><div class="badge-n orange">98%</div><div class="badge-l">Client Satisfaction</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE (outlined text-stroke) -->
+<div class="marquee-strip"><div class="marquee-inner">
+  <span>Bussiness</span><span class="msep solid">✦</span>
+  <span class="solid">Strategies</span><span class="msep">✦</span>
+  <span>Branding</span><span class="msep solid">✦</span>
+  <span class="solid">Marketing</span><span class="msep">✦</span>
+  <span>Content Creation</span><span class="msep solid">✦</span>
+  <span class="solid">Bussiness</span><span class="msep">✦</span>
+  <span>Strategies</span><span class="msep solid">✦</span>
+  <span class="solid">Branding</span><span class="msep">✦</span>
+  <span>Marketing</span><span class="msep solid">✦</span>
+  <span class="solid">Content Creation</span><span class="msep">✦</span>
+</div></div>
+
+<!-- ABOUT COMPANY -->
+<section id="trusted"><div class="container" style="text-align:center;max-width:860px;">
+  <div class="eyebrow" style="justify-content:center;">About Company</div>
+  <h2 class="s-title" style="margin-bottom:1.5rem;">Building relationship with our clients through <span class="accent">Creative projects</span></h2>
+  <p style="font-size:1rem;line-height:1.75;color:var(--muted);">In Solvix Strategies we have a team of experts with a wide range of specialized skills and experience in different areas of digital technology. This means that your businesses will be able to access a broad range of technical expertise that you may not have in-house.</p>
+  <div style="margin-top:2rem;"><a href="./pages/about.html" class="btn-fire">Let's Collaborate ↗</a></div>
+</div></section>
+
+<!-- STATS (2x2) -->
+<section id="stats"><div class="stats-grid">
+  <div class="stat-cell reveal"><span class="stat-icon">✦</span><div class="stat-num" data-target="500" data-suffix="+">0</div><div class="stat-label">Active Projects</div></div>
+  <div class="stat-cell reveal rd1"><span class="stat-icon">✦</span><div class="stat-num" data-target="98" data-suffix="%">0</div><div class="stat-label">Client Satisfaction</div></div>
+  <div class="stat-cell reveal rd2"><span class="stat-icon">✦</span><div class="stat-num" data-target="50" data-suffix="+">0</div><div class="stat-label">Happy Employees</div></div>
+  <div class="stat-cell reveal rd3"><span class="stat-icon">✦</span><div class="stat-num" data-target="250" data-suffix="+">0</div><div class="stat-label">Projects Completed</div></div>
+</div></section>
+
+<!-- WHY CHOOSE US — DIFFERENTIATOR CARDS -->
+<section id="why-us"><div class="container">
+  <div class="why-head reveal">
+    <div class="eyebrow" style="justify-content:center;">Why Choose Us</div>
+    <h2 class="s-title">Built different — <span class="accent">on purpose.</span></h2>
+    <p>Most agencies sell process. We sell outcomes. Two divisions, one team, senior people on the work — engineered to ship measurable results, not status reports.</p>
+  </div>
+
+  <div class="why-grid">
+    <div class="why-card reveal">
+      <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg></div>
+      <div class="why-content">
+        <!-- <span class="why-num">01 — Differentiator</span> -->
+        <h4>Outcome over deliverables</h4>
+        <p>Every engagement starts with success metrics, not scope docs. We ship measurable business outcomes — and the receipts to prove it.</p>
+      </div>
+    </div>
+
+    <div class="why-card reveal rd1">
+      <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+      <div class="why-content">
+        <!-- <span class="why-num">02 — Differentiator</span> -->
+        <h4>Senior bench, not junior delegation</h4>
+        <p>You work directly with senior specialists from day one. No bait-and-switch, no revolving door of juniors learning on your account.</p>
+      </div>
+    </div>
+
+    <div class="why-card reveal rd2">
+      <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="18" r="3"/><path d="M9 6h6"/><path d="M9 18h6"/><path d="M6 9v6"/><path d="M18 9v6"/></svg></div>
+      <div class="why-content">
+        <!-- <span class="why-num">03 — Differentiator</span> -->
+        <h4>End-to-end capability</h4>
+        <p>Two divisions, seven practices. From strategy decks to shipped software — one accountability owner, no vendor patchwork.</p>
+      </div>
+    </div>
+
+    <div class="why-card reveal rd3">
+      <div class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 17l-5-5 5-5"/><path d="M13 7l5 5-5 5"/><path d="M6 12h12"/></svg></div>
+      <div class="why-content">
+        <!-- <span class="why-num">04 — Differentiator</span> -->
+        <h4>Built for partnership, not project handoff</h4>
+        <p>We stay engaged after launch. Most clients are 12+ months in, on retainer or extended scope — because they don't want to break what's working.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="why-strip reveal">
+    <div class="why-strip-item"><span class="why-strip-num">500<sup>+</sup></span><span class="why-strip-l">Projects shipped</span></div>
+    <div class="why-strip-item"><span class="why-strip-num">98<sup>%</sup></span><span class="why-strip-l">Client satisfaction</span></div>
+    <div class="why-strip-item"><span class="why-strip-num">50<sup>+</sup></span><span class="why-strip-l">Specialists on bench</span></div>
+    <div class="why-strip-item"><span class="why-strip-num">12<sup>m+</sup></span><span class="why-strip-l">Avg engagement</span></div>
+  </div>
+</div></section>
+
+<!-- SERVICES PREVIEW — TWO DIVISIONS -->
+<section id="services-home">
+  <div class="container">
+    <div class="svc-section-head">
+      <div class="reveal">
+        <div class="eyebrow"><span class="ey-rule"></span>Our Services</div>
+        <h2 class="s-title">Two divisions. <span class="accent">Two specialist teams.</span></h2>
+      </div>
+      <div class="reveal rd1 svc-section-side">
+        <p class="s-sub">Solvix Strategies for brand &amp; growth. Solvix Tek for product &amp; engineering. Pick one — or run both in parallel.</p>
+        <a href="./pages/services.html" class="svc-section-link">View All Services <span class="svc-sl-arrow">→</span></a>
+      </div>
+    </div>
+
+    <!-- DIVISION 01 — SOLVIX STRATEGIES -->
+    <div class="division-block reveal">
+      <div class="div-block-head">
+        <div class="dbh-left">
+          <span class="dbh-tag">Division 01</span>
+          <h3>Solvix Strategies — brand, growth &amp; creative</h3>
+        </div>
+        <div class="dbh-count">04 services</div>
+      </div>
+      <div class="div-svc-grid">
+        <a href="./pages/services.html" class="home-svc-card reveal" aria-label="Business Analysis — open services page">
+          <img class="hsc-img" src="../images/Sahil_sir_RD.jpeg" alt="Business Analysis">
+          <div class="hsc-inner">
+            <div class="hsc-top">
+              <span class="hsc-num">01</span>
+              <span class="hsc-corner" aria-hidden="true">↗</span>
+            </div>
+            <div class="hsc-bottom">
+              <span class="hsc-tag">Solvix Strategies</span>
+              <h4>Business Analysis</h4>
+              <p>Diagnostics that turn messy operations into a defensible roadmap.</p>
+            </div>
+          </div>
+        </a>
+        <a href="./pages/services.html" class="home-svc-card reveal rd1" aria-label="Brand Design — open services page">
+          <img class="hsc-img" src="https://images.pexels.com/photos/7580766/pexels-photo-7580766.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Brand Design">
+          <div class="hsc-inner">
+            <div class="hsc-top">
+              <span class="hsc-num">02</span>
+              <span class="hsc-corner" aria-hidden="true">↗</span>
+            </div>
+            <div class="hsc-bottom">
+              <span class="hsc-tag">Solvix Strategies</span>
+              <h4>Brand Design</h4>
+              <p>Identity systems that compound recognition at every touchpoint.</p>
+            </div>
+          </div>
+        </a>
+        <a href="./pages/services.html" class="home-svc-card reveal rd2" aria-label="Content and Marketing — open services page">
+          <img class="hsc-img" src="https://images.pexels.com/photos/7581119/pexels-photo-7581119.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Content & Marketing">
+          <div class="hsc-inner">
+            <div class="hsc-top">
+              <span class="hsc-num">03</span>
+              <span class="hsc-corner" aria-hidden="true">↗</span>
+            </div>
+            <div class="hsc-bottom">
+              <span class="hsc-tag">Solvix Strategies</span>
+              <h4>Content &amp; Marketing</h4>
+              <p>Compounding content engines — SEO, long-form, lifecycle, social.</p>
+            </div>
+          </div>
+        </a>
+        <a href="./pages/services.html" class="home-svc-card reveal rd3" aria-label="Video Production — open services page">
+          <img class="hsc-img" src="https://images.pexels.com/photos/7580638/pexels-photo-7580638.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Video Production">
+          <div class="hsc-inner">
+            <div class="hsc-top">
+              <span class="hsc-num">04</span>
+              <span class="hsc-corner" aria-hidden="true">↗</span>
+            </div>
+            <div class="hsc-bottom">
+              <span class="hsc-tag">Solvix Strategies</span>
+              <h4>Video Production</h4>
+              <p>Brand films and platform-native short-form, tuned to one objective.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- DIVISION 02 — SOLVIX TEK -->
+    <div class="division-block reveal">
+      <div class="div-block-head">
+        <div class="dbh-left">
+          <span class="dbh-tag">Division 02</span>
+          <h3>Solvix Tek — engineering &amp; applied technology</h3>
+        </div>
+        <div class="dbh-count">03 services</div>
+      </div>
+      <div class="div-svc-grid cols-3">
+        <a href="./pages/services.html" class="home-svc-card reveal" aria-label="Product Development — open services page">
+          <img class="hsc-img" src="https://images.pexels.com/photos/16323580/pexels-photo-16323580.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Product Development">
+          <div class="hsc-inner">
+            <div class="hsc-top">
+              <span class="hsc-num">05</span>
+              <span class="hsc-corner" aria-hidden="true">↗</span>
+            </div>
+            <div class="hsc-bottom">
+              <span class="hsc-tag">Solvix Tek</span>
+              <h4>Product Development</h4>
+              <p>MVPs to full-stack platforms — typed, tested, instrumented day one.</p>
+            </div>
+          </div>
+        </a>
+        <a href="./pages/services.html" class="home-svc-card reveal rd1" aria-label="IT Services — open services page">
+          <img class="hsc-img" src="https://images.pexels.com/photos/36706460/pexels-photo-36706460.jpeg?auto=compress&cs=tinysrgb&w=900" alt="IT Services">
+          <div class="hsc-inner">
+            <div class="hsc-top">
+              <span class="hsc-num">06</span>
+              <span class="hsc-corner" aria-hidden="true">↗</span>
+            </div>
+            <div class="hsc-bottom">
+              <span class="hsc-tag">Solvix Tek</span>
+              <h4>IT Services</h4>
+              <p>Cloud, DevOps and managed support — quiet engineering in the background.</p>
+            </div>
+          </div>
+        </a>
+        <a href="./pages/services.html" class="home-svc-card reveal rd2" aria-label="Research and Development — open services page">
+          <img class="hsc-img" src="https://images.pexels.com/photos/7580752/pexels-photo-7580752.jpeg?auto=compress&cs=tinysrgb&w=900" alt="R&D">
+          <div class="hsc-inner">
+            <div class="hsc-top">
+              <span class="hsc-num">07</span>
+              <span class="hsc-corner" aria-hidden="true">↗</span>
+            </div>
+            <div class="hsc-bottom">
+              <span class="hsc-tag">Solvix Tek</span>
+              <h4>R&amp;D</h4>
+              <p>Applied research — AI agents, vision, IoT and process automation.</p>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO / EXCLUSIVE PROJECTS with spinning badge -->
+<!-- <section id="portfolio"><div class="container">
+  <div class="port-head reveal">
+    <div>
+      <div class="eyebrow">Exclusive Projects</div>
+      <h2 class="s-title">Checkout our best &amp; <span class="accent">exclusive projects</span></h2>
+    </div>
+    <a href="./pages/services.html" class="btn-outline">View All ↗</a>
+  </div>
+  <div class="port-grid">
+    <div class="port-card tall reveal">
+      <img src="https://images.pexels.com/photos/7580750/pexels-photo-7580750.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Mockup 3d">
+      <div class="port-overlay"></div>
+      <div class="spin-badge">
+        <div class="ring">
+          <svg viewBox="0 0 100 100">
+            <defs><path id="circ" d="M 50,50 m -38,0 a 38,38 0 1,1 76,0 a 38,38 0 1,1 -76,0"/></defs>
+            <text><textPath href="#circ">VIEW PROJECT · VIEW PROJECT · </textPath></text>
+          </svg>
+        </div>
+        <div class="arr">↗</div>
+      </div>
+      <div class="port-content">
+        <div class="port-cat">01 · Design</div>
+        <div class="port-ttl">Mockup 3d</div>
+      </div>
+    </div>
+    <div class="port-card reveal rd1">
+      <img src="https://images.pexels.com/photos/7581116/pexels-photo-7581116.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Tricity Branding">
+      <div class="port-overlay"></div>
+      <div class="port-content">
+        <div class="port-cat">02 · Branding</div>
+        <div class="port-ttl">Tricity Branding</div>
+      </div>
+    </div>
+    <div class="port-card reveal rd2">
+      <img src="https://images.pexels.com/photos/7580768/pexels-photo-7580768.jpeg?auto=compress&cs=tinysrgb&w=800" alt="3d Wheel Top">
+      <div class="port-overlay"></div>
+      <div class="port-content">
+        <div class="port-cat">03 · Product</div>
+        <div class="port-ttl">3d Wheel Top</div>
+      </div>
+    </div>
+  </div>
+</div></section> -->
+
+<!-- BLOG PREVIEW -->
+<section id="blog-home"><div class="container">
+  <div class="blog-head reveal">
+    <div>
+      <div class="eyebrow">Latest News</div>
+      <h2 class="s-title">Amazing research news &amp; <span class="accent">blogs</span></h2>
+    </div>
+    <a href="./pages/blog.html" class="btn-outline">All Articles ↗</a>
+  </div>
+  <div class="blog-grid" style="grid-template-columns:repeat(3,1fr);">
+    <article class="blog-card reveal"><a href="./pages/blog-post.html?id=1" style="text-decoration:none;color:inherit;display:block;"><div class="blog-card-img"><img src="https://images.pexels.com/photos/16323580/pexels-photo-16323580.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Emerging tech"><div class="blog-date">07 Mar 2025</div></div><div class="blog-card-body"><span class="blog-tag">Technology</span><h3>How emerging tech is reshaping global industries</h3><p>A deep look at the technologies quietly redrawing the map of how modern industries operate and compete.</p><span class="blog-read">Read More →</span></div></a></article>
+    <article class="blog-card reveal rd1"><a href="./pages/blog-post.html?id=2" style="text-decoration:none;color:inherit;display:block;"><div class="blog-card-img"><img src="https://images.pexels.com/photos/7580750/pexels-photo-7580750.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Digital transformation"><div class="blog-date">07 Mar 2025</div></div><div class="blog-card-body"><span class="blog-tag">Business</span><h3>Why digital transformation drives modern businesses</h3><p>Exploring why companies that invest in digital foundations consistently outpace those that don't.</p><span class="blog-read">Read More →</span></div></a></article>
+    <article class="blog-card reveal rd2"><a href="./pages/blog-post.html?id=4" style="text-decoration:none;color:inherit;display:block;"><div class="blog-card-img"><img src="https://images.pexels.com/photos/4623544/pexels-photo-4623544.jpeg?auto=compress&cs=tinysrgb&w=600" alt="AI daily tasks"><div class="blog-date">20 Feb 2025</div></div><div class="blog-card-body"><span class="blog-tag">Consultation</span><h3>Why artificial intelligence is redefining daily tasks</h3><p>How AI assistants are changing the rhythm of work, from scheduling to creative collaboration.</p><span class="blog-read">Read More →</span></div></a></article>
+  </div>
+</div></section>
+
+<!-- CORAL CTA -->
+<section class="cta-section"><div class="cta-bg"></div><div class="cta-glow"></div><div class="container" style="position:relative;z-index:2"><div class="cta-box reveal">
+  <div class="eyebrow">Let's Build Together</div>
+  <h2>Ready to unlock your<br><em style="color:var(--c2);font-style:italic">next stage of growth?</em></h2>
+  <p>Book a free consultation — we'll map out a strategy tailored to your business.</p>
+  <div class="cta-btns">
+    <a href="./pages/contact.html" class="btn-fire">Schedule Free Consultation ↗</a>
+    <a href="tel:+919403625528" class="btn-outline">Call Us Today</a>
+  </div>
+</div></div></section>
+
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="f-logo"><img src="./solvix-logo.png" alt="Solvix Strategies"></div>
+        <p class="f-desc">Pune-based consultancy dedicated to empowering businesses with innovative technology, strategic growth consulting, and effective digital solutions.</p>
+        <div class="f-social"><a href="#" class="soc" aria-label="LinkedIn">in</a><a href="#" class="soc" aria-label="X">tw</a><a href="#" class="soc" aria-label="Facebook">fb</a><a href="#" class="soc" aria-label="Instagram">ig</a></div>
+      </div>
+      <div class="footer-col"><h5>Services</h5>
+        <div class="f-svc-group">
+          <div class="f-svc-sub">Solvix Strategies</div>
+          <ul>
+            <li><a href="./pages/services.html">Business Analysis</a></li>
+            <li><a href="./pages/services.html">Brand Design</a></li>
+            <li><a href="./pages/services.html">Content &amp; Marketing</a></li>
+            <li><a href="./pages/services.html">Video Production</a></li>
+          </ul>
+        </div>
+        <div class="f-svc-group">
+          <div class="f-svc-sub">Solvix Tek</div>
+          <ul>
+            <li><a href="./pages/services.html">Product Development</a></li>
+            <li><a href="./pages/services.html">IT Services</a></li>
+            <li><a href="./pages/services.html">R&amp;D</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-col"><h5>Company</h5><ul>
+        <li><a href="./pages/about.html">About Us</a></li>
+        <li><a href="./pages/blog.html">Blog</a></li>
+        <li><a href="./pages/contact.html">Contact</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Contact</h5><ul>
+        <li><a href="mailto:solvixstrategies@gmail.com">solvixstrategies@gmail.com</a></li>
+        <li><a href="tel:+919403625528">+91 94036 25528</a></li>
+        <li><a href="tel:+917387387489">+91 73873 87489</a></li>
+        <li><a href="#">Pune, Maharashtra, India</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p class="f-copy">© Solvix Strategies 2025. All rights reserved.</p>
+      <div class="f-legal"><a href="./pages/privacy.html">Privacy Policy</a><a href="./pages/terms.html">Terms of Service</a></div>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="workModal" onclick="if(event.target===this)closeWork()">
+  <div class="modal-box"><button class="modal-close" onclick="closeWork()">✕</button><img class="modal-img" src="" alt=""><div class="modal-body"><span class="modal-cat"></span><h2></h2><p></p><div class="modal-meta"></div></div></div>
+</div>
+<script src="./js/data.js"></script>
+<script src="./js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Solvix Strategies services — Business Analysis, Product Development, IT Services, Branding, Video Production, Content & Marketing.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<title>Services — Solvix Strategies</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div id="page-transition"></div>
+<canvas id="global3D"></canvas>
+<div id="cur"></div>
+<div id="cur-ring"></div>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="../index.html">Home</a>
+  <a href="../pages/about.html">About Us</a>
+  <a href="../pages/services.html">Services</a>
+  <a href="../pages/blog.html">Blog</a>
+  <a href="../pages/contact.html">Contact</a>
+</div>
+
+<nav id="nav">
+  <a href="../index.html" class="logo"><img src="../solvix-logo.png" alt="Solvix Strategies"></a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../pages/about.html">About Us</a></li>
+    <li><a href="../pages/services.html" class="active-link">Services</a></li>
+    <li><a href="../pages/blog.html">Blog</a></li>
+    <li><a href="../pages/contact.html" class="cta-nav">Contact →</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- SERVICES — RICH HERO -->
+<section class="services-hero">
+  <div class="services-hero-bg"></div>
+  <div class="services-hero-inner">
+    <div class="sh-breadcrumb">
+      <a href="../index.html">Home</a>
+      <span class="sep">›</span>
+      <span class="now">Services</span>
+    </div>
+
+    <div class="sh-grid">
+      <!-- LEFT — content -->
+      <div class="sh-left reveal">
+        <div class="sh-eyebrow">Our Services — Two Divisions, Seven Practices</div>
+        <h1 class="sh-title">From strategy decks to <em>shipped software.</em></h1>
+        <p class="sh-lead">We work end-to-end across the messy middle of growth and tech. <strong>Solvix Strategies</strong> handles brand, content, marketing and creative. <strong>Solvix Tek</strong> handles product, infrastructure and applied research. Engage either independently — or run both in parallel for end-to-end transformation.</p>
+
+        <div class="sh-stats-inline">
+          <div class="sh-stat-item"><span class="num">02</span><span class="l">Divisions</span></div>
+          <div class="sh-stat-item"><span class="num">07</span><span class="l">Practices</span></div>
+          <div class="sh-stat-item"><span class="num">500<sup>+</sup></span><span class="l">Projects shipped</span></div>
+          <div class="sh-stat-item"><span class="num">98<sup>%</sup></span><span class="l">Satisfaction</span></div>
+        </div>
+
+        <div class="sh-btns">
+          <a href="../pages/contact.html" class="btn-fire">Schedule a Call ↗</a>
+          <a href="#division-strategies" class="btn-outline">Browse All Services</a>
+        </div>
+      </div>
+
+      <!-- RIGHT — division preview cards -->
+      <div class="sh-right">
+        <a href="#division-strategies" class="sh-division sh-division-1 reveal rd1">
+          <div class="sh-div-head">
+            <span class="sh-div-tag">Division 01</span>
+            <span class="sh-div-arrow" aria-hidden="true">↗</span>
+          </div>
+          <h3>Solvix Strategies</h3>
+          <p class="sh-div-sub">Brand · Growth · Creative</p>
+          <ul class="sh-div-list">
+            <li>Business Analysis</li>
+            <li>Brand Design</li>
+            <li>Content &amp; Marketing</li>
+            <li>Video Production</li>
+          </ul>
+          <div class="sh-div-foot">
+            <span>04 Practices</span>
+            <span class="sh-div-cta">Explore →</span>
+          </div>
+        </a>
+
+        <a href="#division-tek" class="sh-division sh-division-2 reveal rd2">
+          <div class="sh-div-head">
+            <span class="sh-div-tag">Division 02</span>
+            <span class="sh-div-arrow" aria-hidden="true">↗</span>
+          </div>
+          <h3>Solvix Tek</h3>
+          <p class="sh-div-sub">Engineering · Applied Tech</p>
+          <ul class="sh-div-list">
+            <li>Product Development</li>
+            <li>IT Services</li>
+            <li>R&amp;D</li>
+          </ul>
+          <div class="sh-div-foot">
+            <span>03 Practices</span>
+            <span class="sh-div-cta">Explore →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIVISION 01 — SOLVIX STRATEGIES -->
+<section class="division-section" id="division-strategies"><div class="container">
+  <div class="division-head reveal">
+    <div class="division-brand">Solvix Strategies</div>
+    <h2 class="s-title">Brand, growth &amp; <span class="accent">creative</span></h2>
+    <p>The commercial-and-creative arm. Where we shape how your business is positioned, perceived and discovered in the market — backed by analytics, not guesswork.</p>
+  </div>
+  <div class="services-full-grid">
+    <article class="service-full-card reveal" data-svc="01">
+      <span class="sfc-num" aria-hidden="true">01</span>
+      <span class="sfc-tag">Strategies</span>
+      <div class="sfc-icon-wrap"><svg class="sfc-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 28h24"/><path d="M8 24v-6"/><path d="M14 24v-12"/><path d="M20 24v-9"/><path d="M26 24v-15"/><path d="M6 13l5-3 5 3 5-7 5-2"/></svg></div>
+      <h3 class="sfc-title">Business Analysis</h3>
+      <p class="sfc-desc">We audit your operations, surface bottlenecks, and translate raw data into prioritised roadmaps you can defend in front of any stakeholder. Stakeholder interviews paired with quantitative diagnostics — every recommendation is measurable, sequenced and ready to execute.</p>
+      <a href="#" class="sfc-link" aria-label="View details">View Details <span class="sfc-link-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a>
+      <span class="sfc-shine" aria-hidden="true"></span>
+    </article>
+    <article class="service-full-card reveal rd1" data-svc="02">
+      <span class="sfc-num" aria-hidden="true">02</span>
+      <span class="sfc-tag">Strategies</span>
+      <div class="sfc-icon-wrap"><svg class="sfc-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4C9 4 4 9 4 16c0 6 4 12 12 12 1 0 2-1 2-2 0-2-2-2-2-4 0-1 1-2 2-2h3c4 0 7-3 7-7 0-5-5-9-12-9z"/><circle cx="10" cy="14" r="1.5" fill="currentColor" stroke="none"/><circle cx="14" cy="9" r="1.5" fill="currentColor" stroke="none"/><circle cx="22" cy="11" r="1.5" fill="currentColor" stroke="none"/><circle cx="23" cy="19" r="1.5" fill="currentColor" stroke="none"/></svg></div>
+      <h3 class="sfc-title">Brand Design</h3>
+      <p class="sfc-desc">Identity systems engineered to scale across every touchpoint — logo, typography, motion and tone of voice. We build the full system, not just visual assets in a folder. Brands that compound recognition over time and feel coherent on a billboard, a button or a 30-second clip.</p>
+      <a href="#" class="sfc-link" aria-label="View details">View Details <span class="sfc-link-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a>
+      <span class="sfc-shine" aria-hidden="true"></span>
+    </article>
+    <article class="service-full-card reveal rd2" data-svc="03">
+      <span class="sfc-num" aria-hidden="true">03</span>
+      <span class="sfc-tag">Strategies</span>
+      <div class="sfc-icon-wrap"><svg class="sfc-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13v6a2 2 0 002 2h2v6l4-3 16 5V5L11 11H5a2 2 0 00-2 2z"/><path d="M11 11v12"/></svg></div>
+      <h3 class="sfc-title">Content &amp; Marketing</h3>
+      <p class="sfc-desc">End-to-end content engines: research, narrative, production, distribution and measurement. We focus on compounding channels — SEO, long-form thought leadership, lifecycle email, organic social — so growth keeps paying out long after the campaign ends. No vanity metrics.</p>
+      <a href="#" class="sfc-link" aria-label="View details">View Details <span class="sfc-link-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a>
+      <span class="sfc-shine" aria-hidden="true"></span>
+    </article>
+    <article class="service-full-card reveal" data-svc="04">
+      <span class="sfc-num" aria-hidden="true">04</span>
+      <span class="sfc-tag">Strategies</span>
+      <div class="sfc-icon-wrap"><svg class="sfc-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 13l8-4v14l-8-4"/><rect x="2" y="9" width="20" height="14" rx="2"/><circle cx="11" cy="16" r="3.5"/></svg></div>
+      <h3 class="sfc-title">Video Production</h3>
+      <p class="sfc-desc">Scripted brand films, performance-driven short-form, founder-led talking head — we handle script, shoot, edit and platform-native delivery in-house. Every cut is tuned to one specific objective: awareness, conversion or community. Shipped in formats native to the channel.</p>
+      <a href="#" class="sfc-link" aria-label="View details">View Details <span class="sfc-link-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a>
+      <span class="sfc-shine" aria-hidden="true"></span>
+    </article>
+  </div>
+</div></section>
+
+<!-- DIVISION 02 — SOLVIX TEK -->
+<section class="division-section division-section--alt" id="division-tek"><div class="container">
+  <div class="division-head reveal">
+    <div class="division-brand">Solvix Tek</div>
+    <h2 class="s-title">Engineering &amp; <span class="accent">applied technology</span></h2>
+    <p>The build arm. Modern stacks, no legacy compromises — we engineer the products, infrastructure and emerging-tech capabilities that turn strategy into shipped software.</p>
+  </div>
+  <div class="services-full-grid">
+    <article class="service-full-card reveal" data-svc="05">
+      <span class="sfc-num" aria-hidden="true">05</span>
+      <span class="sfc-tag">Tek</span>
+      <div class="sfc-icon-wrap"><svg class="sfc-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4l11 6v12l-11 6-11-6V10z"/><path d="M5 10l11 6 11-6"/><path d="M16 16v12"/></svg></div>
+      <h3 class="sfc-title">Product Development</h3>
+      <p class="sfc-desc">Engineered MVPs and full-stack product builds for SaaS, fintech and B2B platforms. Product managers paired with senior engineers take you from validated idea to a release-ready application — typed, tested and instrumented from day one. Modern stacks; no legacy compromises.</p>
+      <a href="#" class="sfc-link" aria-label="View details">View Details <span class="sfc-link-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a>
+      <span class="sfc-shine" aria-hidden="true"></span>
+    </article>
+    <article class="service-full-card reveal rd1" data-svc="06">
+      <span class="sfc-num" aria-hidden="true">06</span>
+      <span class="sfc-tag">Tek</span>
+      <div class="sfc-icon-wrap"><svg class="sfc-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="22" height="7" rx="1.5"/><rect x="5" y="14" width="22" height="7" rx="1.5"/><rect x="5" y="23" width="22" height="6" rx="1.5"/><circle cx="9" cy="8.5" r=".9" fill="currentColor" stroke="none"/><circle cx="9" cy="17.5" r=".9" fill="currentColor" stroke="none"/><circle cx="9" cy="26" r=".9" fill="currentColor" stroke="none"/></svg></div>
+      <h3 class="sfc-title">IT Services</h3>
+      <p class="sfc-desc">Cloud infrastructure, system integration and managed engineering support for teams without a full ops department. DevOps pipelines, monitoring, security hardening and incident response — operating quietly in the background so your product team can ship without the firefighting.</p>
+      <a href="#" class="sfc-link" aria-label="View details">View Details <span class="sfc-link-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a>
+      <span class="sfc-shine" aria-hidden="true"></span>
+    </article>
+    <article class="service-full-card reveal rd2" data-svc="07">
+      <span class="sfc-num" aria-hidden="true">07</span>
+      <span class="sfc-tag">Tek</span>
+      <div class="sfc-icon-wrap"><svg class="sfc-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="3"/><ellipse cx="16" cy="16" rx="13" ry="5"/><ellipse cx="16" cy="16" rx="13" ry="5" transform="rotate(60 16 16)"/><ellipse cx="16" cy="16" rx="13" ry="5" transform="rotate(120 16 16)"/></svg></div>
+      <h3 class="sfc-title">R&amp;D</h3>
+      <p class="sfc-desc">Applied research for emerging technology — AI agents, computer vision, IoT and process automation. We prototype, benchmark and de-risk new capabilities so you can move fast without betting the business on unproven tech. Outputs are honest about what works and what doesn't.</p>
+      <a href="#" class="sfc-link" aria-label="View details">View Details <span class="sfc-link-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span></a>
+      <span class="sfc-shine" aria-hidden="true"></span>
+    </article>
+  </div>
+</div></section>
+
+<section id="process"><div class="container">
+  <div class="proc-head reveal">
+    <div class="eyebrow" style="justify-content:center;">Work Process</div>
+    <h2 class="s-title">Our work methodology for <span class="accent">growing your business</span></h2>
+  </div>
+  <div class="proc-line">
+    <div class="proc-step reveal"><div class="proc-circle pc1">01</div><h4>Understand &amp; Define</h4><p>Deep initial consultation and needs assessment to understand your business and goals.</p></div>
+    <div class="proc-step reveal rd1"><div class="proc-circle pc2">02</div><h4>Strategize &amp; Plan</h4><p>Tailored roadmaps and custom solutions aligned with your systems and customer journey.</p></div>
+    <div class="proc-step reveal rd2"><div class="proc-circle pc3">03</div><h4>Execute &amp; Iterate</h4><p>Agile sprints with continuous feedback to ensure flexibility and quality.</p></div>
+    <div class="proc-step reveal rd3"><div class="proc-circle pc4">04</div><h4>Monitor &amp; Support</h4><p>Smooth launch, ongoing maintenance, and constant refinement for long-term success.</p></div>
+  </div>
+</div></section>
+
+<section class="cta-section"><div class="cta-bg"></div><div class="cta-glow"></div><div class="container" style="position:relative;z-index:2"><div class="cta-box reveal">
+  <div class="eyebrow">Let's Collaborate</div>
+  <h2>Ready to unlock your<br><em style="color:var(--c2);font-style:italic">full potential?</em></h2>
+  <p>Book a free consultation — we'll map out a strategy tailored to your business.</p>
+  <div class="cta-btns">
+    <a href="../pages/contact.html" class="btn-fire">Schedule Free Consultation ↗</a>
+    <a href="tel:+919403625528" class="btn-outline">Call Us Today</a>
+  </div>
+</div></div></section>
+
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="f-logo"><img src="../solvix-logo.png" alt="Solvix Strategies"></div>
+        <p class="f-desc">Pune-based consultancy dedicated to empowering businesses with innovative technology, strategic growth consulting, and effective digital solutions.</p>
+        <div class="f-social"><a href="#" class="soc">in</a><a href="#" class="soc">tw</a><a href="#" class="soc">fb</a><a href="#" class="soc">ig</a></div>
+      </div>
+      <div class="footer-col"><h5>Services</h5>
+        <div class="f-svc-group">
+          <div class="f-svc-sub">Solvix Strategies</div>
+          <ul>
+            <li><a href="../pages/services.html">Business Analysis</a></li>
+            <li><a href="../pages/services.html">Brand Design</a></li>
+            <li><a href="../pages/services.html">Content &amp; Marketing</a></li>
+            <li><a href="../pages/services.html">Video Production</a></li>
+          </ul>
+        </div>
+        <div class="f-svc-group">
+          <div class="f-svc-sub">Solvix Tek</div>
+          <ul>
+            <li><a href="../pages/services.html">Product Development</a></li>
+            <li><a href="../pages/services.html">IT Services</a></li>
+            <li><a href="../pages/services.html">R&amp;D</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-col"><h5>Company</h5><ul>
+        <li><a href="../pages/about.html">About Us</a></li>
+        <li><a href="../pages/blog.html">Blog</a></li>
+        <li><a href="../pages/contact.html">Contact</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Contact</h5><ul>
+        <li><a href="mailto:solvixstrategies@gmail.com">solvixstrategies@gmail.com</a></li>
+        <li><a href="tel:+919403625528">+91 94036 25528</a></li>
+        <li><a href="tel:+917387387489">+91 73873 87489</a></li>
+        <li><a href="#">Pune, Maharashtra, India</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p class="f-copy">© Solvix Strategies 2025. All rights reserved.</p>
+      <div class="f-legal"><a href="../pages/privacy.html">Privacy Policy</a><a href="../pages/terms.html">Terms of Service</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- SERVICE DETAIL MODAL -->
+<div class="svc-modal" id="svcModal" aria-hidden="true">
+  <div class="svc-modal-backdrop" data-svc-close></div>
+  <div class="svc-modal-panel" role="dialog" aria-modal="true" aria-labelledby="svcModalTitle">
+    <button class="svc-modal-close" data-svc-close aria-label="Close">×</button>
+    <div class="svc-modal-head">
+      <span class="svc-modal-tag" id="svcModalTag">Solvix Strategies</span>
+      <h2 id="svcModalTitle"><span class="svc-modal-num" id="svcModalNum">01</span> <span id="svcModalName">Business Analysis</span></h2>
+      <p id="svcModalDesc"></p>
+    </div>
+    <div class="svc-modal-body">
+      <div class="svc-modal-features">
+        <div class="svc-modal-features-label">What's Included</div>
+        <div id="svcModalFeatures"></div>
+      </div>
+    </div>
+    <div class="svc-modal-foot">
+      <button class="btn-outline" data-svc-close>Close</button>
+      <a href="../pages/contact.html" class="btn-fire">Let's Collaborate ↗</a>
+    </div>
+  </div>
+</div>
+
+<script>
+const SVC_DATA = {
+  '01': {
+    tag: 'Solvix Strategies',
+    title: 'Business Analysis',
+    desc: 'We audit your operations, surface bottlenecks, and translate raw data into prioritised, defensible roadmaps — every recommendation measurable, sequenced and ready to execute.',
+    features: ['Business Acumen','Identifying Needs & Requirements','Solution Design Evaluation','Cost Benefit Analysis','Feasibility Studies','Implement & Testing','Ongoing Analysis & Improvement','Risk Management']
+  },
+  '02': {
+    tag: 'Solvix Strategies',
+    title: 'Brand Design',
+    desc: 'Graphic design and identity assets engineered to scale across every brand touchpoint — from logo and packaging to ads and stationery.',
+    features: ['Logo','Brochure','Catalogue','Visiting Card','ID Card','PPT','Packaging','Branding','Ads & Flyers']
+  },
+  '03': {
+    tag: 'Solvix Strategies',
+    title: 'Content & Marketing',
+    desc: 'End-to-end content engines and social media management — built to drive measurable engagement, paid reach and compounding organic growth.',
+    features: ['Paid Ads & Promotion','Organic Social Strategy','Community Management','Long-form Content Writing','Lifecycle Email Campaigns','Audience Research','Performance Reporting','Distribution Strategy']
+  },
+  '04': {
+    tag: 'Solvix Strategies',
+    title: 'Video Production',
+    desc: 'Full-stack video production across formats — from live shoots and corporate films to animation, CGI and short-form ads, all tuned to one specific objective.',
+    features: ['Shoots','Editing','Animation Video','CGI Video / Ads','Corporate Video','Commercial Video','Reels & Ads']
+  },
+  '05': {
+    tag: 'Solvix Tek',
+    title: 'Product Development',
+    desc: 'End-to-end product development — covering planning, optimisation, lifecycle and quality from production through ongoing management.',
+    features: ['Production Planning','Process Optimization','Planning & Organization','Performance Management','Detail Planning','Supply Chain Management','Technology Automation','Manufacturing Process Development','Market Monitoring','Product Lifecycle & Management','Quality Assuring','Risk Management']
+  },
+  '06': {
+    tag: 'Solvix Tek',
+    title: 'IT Services',
+    desc: 'Modern web infrastructure, custom software and cyber security — engineered for reliability, performance and operational calm.',
+    groups: [
+      { name: 'Web Development', features: ['Website Development','App Design','Software Development','Google Business Management','SEO Optimization'] },
+      { name: 'Cyber Security', features: ['Security Audits','Vulnerability Assessment','Threat Monitoring','Incident Response','Data Protection','Compliance & Privacy'] }
+    ]
+  },
+  '07': {
+    tag: 'Solvix Tek',
+    title: 'R&D',
+    desc: 'Applied research that takes new ideas from concept through prototype, simulation and validation — de-risking new technology before it scales.',
+    features: ['Idea Generation & Concept Development','Competitive Analysis','Designing & Engineering','Testing Validation','Engineering Design','Prototyping','Simulation & Modeling']
+  }
+};
+
+(function(){
+  const modal = document.getElementById('svcModal');
+  if(!modal) return;
+  const tagEl = document.getElementById('svcModalTag');
+  const numEl = document.getElementById('svcModalNum');
+  const nameEl = document.getElementById('svcModalName');
+  const descEl = document.getElementById('svcModalDesc');
+  const featEl = document.getElementById('svcModalFeatures');
+
+  function openSvc(id){
+    const data = SVC_DATA[id];
+    if(!data) return;
+    tagEl.textContent = data.tag;
+    numEl.textContent = id;
+    nameEl.textContent = data.title;
+    descEl.textContent = data.desc;
+
+    // Render either grouped sub-categories or a flat feature list
+    if (Array.isArray(data.groups)) {
+      featEl.innerHTML = data.groups.map(g =>
+        '<div class="svc-modal-group">' +
+          '<div class="svc-modal-group-name">' + g.name + '</div>' +
+          '<ul>' + g.features.map(f => '<li>' + f + '</li>').join('') + '</ul>' +
+        '</div>'
+      ).join('');
+    } else {
+      featEl.innerHTML = '<ul>' + (data.features || []).map(f => '<li>' + f + '</li>').join('') + '</ul>';
+    }
+
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden','false');
+    document.body.classList.add('modal-lock');
+  }
+  function closeSvc(){
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden','true');
+    document.body.classList.remove('modal-lock');
+  }
+
+  document.querySelectorAll('.service-full-card').forEach(card => {
+    card.addEventListener('click', e => {
+      // Allow the in-card link to open the modal too (don't follow href)
+      e.preventDefault();
+      const id = card.dataset.svc;
+      openSvc(id);
+    });
+  });
+
+  modal.addEventListener('click', e => {
+    if(e.target.closest('[data-svc-close]')) closeSvc();
+  });
+  document.addEventListener('keydown', e => {
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeSvc();
+  });
+})();
+</script>
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

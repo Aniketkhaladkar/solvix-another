@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Solvix Strategies Blog — Amazing research news and blogs on strategy, technology, and digital transformation.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<title>Blog — Solvix Strategies</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div id="page-transition"></div>
+<canvas id="global3D"></canvas>
+<div id="cur"></div>
+<div id="cur-ring"></div>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="../index.html">Home</a>
+  <a href="../pages/about.html">About Us</a>
+  <a href="../pages/services.html">Services</a>
+  <a href="../pages/blog.html">Blog</a>
+  <a href="../pages/contact.html">Contact</a>
+</div>
+
+<nav id="nav">
+  <a href="../index.html" class="logo"><img src="../solvix-logo.png" alt="Solvix Strategies"></a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../pages/about.html">About Us</a></li>
+    <li><a href="../pages/services.html">Services</a></li>
+    <li><a href="../pages/blog.html" class="active-link">Blog</a></li>
+    <li><a href="../pages/contact.html" class="cta-nav">Contact →</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- BLOG HERO -->
+<section class="blog-hero">
+  <div class="blog-hero-bg"></div>
+  <div class="blog-hero-inner">
+    <div class="bh-breadcrumb">
+      <a href="../index.html">Home</a>
+      <span class="sep">›</span>
+      <span class="now">Blog</span>
+    </div>
+
+    <div class="bh-grid">
+      <!-- LEFT — content -->
+      <div class="bh-left reveal">
+        <div class="bh-eyebrow">Solvix Editorial — Articles &amp; Insights</div>
+        <h1 class="bh-title">Sharp ideas. <em>Honest takes.</em><br>Every week from the bench.</h1>
+        <p class="bh-lead">Long-form writing on technology, business, growth and the messy work in between — written by the same people who do the work for our clients across <strong>Solvix Strategies</strong> and <strong>Solvix Tek</strong>. No filler, no fluff, no recycled trend pieces.</p>
+
+        <div class="bh-stats">
+          <div class="bh-stat"><span class="num">06</span><span class="l">Articles</span></div>
+          <div class="bh-stat"><span class="num">06</span><span class="l">Categories</span></div>
+          <div class="bh-stat"><span class="num">07 Mar</span><span class="l">Last updated</span></div>
+        </div>
+      </div>
+
+      <!-- RIGHT — featured article card -->
+      <a href="./blog-post.html?id=1" class="bh-featured reveal rd1">
+        <div class="bh-featured-img">
+          <img src="https://images.pexels.com/photos/16323580/pexels-photo-16323580.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="How emerging tech is reshaping global industries">
+        </div>
+        <span class="bh-featured-flag">Featured</span>
+        <div class="bh-featured-body">
+          <div class="bh-featured-meta">
+            <span class="bh-featured-tag">Technology</span>
+            <span class="bh-featured-date">07 Mar 2025 · 6 min read</span>
+          </div>
+          <h3>How emerging tech is reshaping global industries</h3>
+          <p>A deep look at the technologies quietly redrawing the map of how modern industries operate and compete.</p>
+          <span class="bh-featured-cta">Read article →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <!-- Category filter bar -->
+  <div class="blog-filter-wrap reveal">
+    <div class="blog-filter-head">
+      <span class="blog-filter-label"><span class="bf-dot"></span>Filter by Category</span>
+      <span class="blog-filter-count" id="blogFilterCount">Showing 6 articles</span>
+    </div>
+    <div class="blog-filter-bar" id="blogFilterBar">
+      <button class="blog-filter active" data-cat="all">All <span>06</span></button>
+      <button class="blog-filter" data-cat="Technology">Technology <span>01</span></button>
+      <button class="blog-filter" data-cat="Business">Business <span>01</span></button>
+      <button class="blog-filter" data-cat="Marketing">Marketing <span>01</span></button>
+      <button class="blog-filter" data-cat="Consultation">Consultation <span>01</span></button>
+      <button class="blog-filter" data-cat="Campaign">Campaign <span>01</span></button>
+      <button class="blog-filter" data-cat="Finance">Finance <span>01</span></button>
+    </div>
+  </div>
+
+  <div class="blog-main">
+    <div class="blog-grid blog-grid-3" id="blogGrid">
+      <article class="blog-card reveal" data-category="Technology"><a href="./blog-post.html?id=1" style="text-decoration:none;color:inherit;display:block;"><div class="blog-card-img"><img src="https://images.pexels.com/photos/16323580/pexels-photo-16323580.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Emerging tech"><div class="blog-date">07 Mar 2025</div></div><div class="blog-card-body"><span class="blog-tag">Technology</span><h3>How emerging tech is reshaping global industries</h3><p>A deep look at the technologies quietly redrawing the map of how modern industries operate and compete.</p><span class="blog-read">Read More →</span></div></a></article>
+      <article class="blog-card reveal rd1" data-category="Business"><a href="./blog-post.html?id=2" style="text-decoration:none;color:inherit;display:block;"><div class="blog-card-img"><img src="https://images.pexels.com/photos/7580750/pexels-photo-7580750.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Digital transformation"><div class="blog-date">07 Mar 2025</div></div><div class="blog-card-body"><span class="blog-tag">Business</span><h3>Why digital transformation drives modern businesses</h3><p>Exploring why companies that invest in digital foundations consistently outpace those that don't.</p><span class="blog-read">Read More →</span></div></a></article>
+      <article class="blog-card reveal rd2" data-category="Marketing"><a href="./blog-post.html?id=3" style="text-decoration:none;color:inherit;display:block;"><div class="blog-card-img"><img src="https://images.pexels.com/photos/36706460/pexels-photo-36706460.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Automation trends"><div class="blog-date">20 Feb 2025</div></div><div class="blog-card-body"><span class="blog-tag">Marketing</span><h3>How automation trends are impacting global industries</h3><p>From logistics to customer experience — mapping the automation waves reshaping everyday business.</p><span class="blog-read">Read More →</span></div></a></article>
+      <article class="blog-card reveal" data-category="Consultation"><a href="./blog-post.html?id=4" style="text-decoration:none;color:inherit;display:block;"><div class="blog-card-img"><img src="https://images.pexels.com/photos/4623544/pexels-photo-4623544.jpeg?auto=compress&cs=tinysrgb&w=700" alt="AI daily tasks"><div class="blog-date">20 Feb 2025</div></div><div class="blog-card-body"><span class="blog-tag">Consultation</span><h3>Why artificial intelligence is redefining daily tasks</h3><p>How AI assistants are changing the rhythm of work, from scheduling to creative collaboration.</p><span class="blog-read">Read More →</span></div></a></article>
+      <article class="blog-card reveal rd1" data-category="Campaign"><a href="./blog-post.html?id=5" style="text-decoration:none;color:inherit;display:block;"><div class="blog-card-img"><img src="https://images.pexels.com/photos/16323581/pexels-photo-16323581.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Digital skills"><div class="blog-date">20 Feb 2025</div></div><div class="blog-card-body"><span class="blog-tag">Campaign</span><h3>Why digital skills are shaping modern education today</h3><p>A look at how digital literacy is becoming the foundation of modern learning systems.</p><span class="blog-read">Read More →</span></div></a></article>
+      <article class="blog-card reveal rd2" data-category="Finance"><a href="./blog-post.html?id=6" style="text-decoration:none;color:inherit;display:block;"><div class="blog-card-img"><img src="https://images.pexels.com/photos/7580752/pexels-photo-7580752.jpeg?auto=compress&cs=tinysrgb&w=700" alt="New talents"><div class="blog-date">20 Feb 2025</div></div><div class="blog-card-body"><span class="blog-tag">Finance</span><h3>How new talents are bringing new dimensions in workforce</h3><p>A field report on how Gen-Z and early-career hires are reshaping team dynamics and output.</p><span class="blog-read">Read More →</span></div></a></article>
+    </div>
+
+    <div class="blog-empty" id="blogEmpty" hidden>
+      <div class="blog-empty-icon">∅</div>
+      <h3>No articles in this category yet</h3>
+      <p>We're working on it. In the meantime, try a different category or browse all articles.</p>
+      <button class="btn-outline" data-cat="all" onclick="document.querySelector('.blog-filter[data-cat=&quot;all&quot;]').click()">Show all articles</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  const filterBar = document.getElementById('blogFilterBar');
+  const grid = document.getElementById('blogGrid');
+  const empty = document.getElementById('blogEmpty');
+  const counter = document.getElementById('blogFilterCount');
+  if(!filterBar || !grid) return;
+
+  filterBar.addEventListener('click', e => {
+    const btn = e.target.closest('.blog-filter');
+    if(!btn) return;
+    filterBar.querySelectorAll('.blog-filter').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+
+    const cat = btn.dataset.cat;
+    const cards = grid.querySelectorAll('.blog-card');
+    let visibleCount = 0;
+    cards.forEach(card => {
+      const match = (cat === 'all') || (card.dataset.category === cat);
+      card.style.display = match ? '' : 'none';
+      if(match) visibleCount++;
+    });
+
+    if(empty){ empty.hidden = visibleCount > 0; }
+    if(grid){ grid.hidden = visibleCount === 0; }
+    if(counter){
+      counter.textContent = visibleCount === 0
+        ? 'No articles found'
+        : 'Showing ' + visibleCount + ' article' + (visibleCount === 1 ? '' : 's') + (cat === 'all' ? '' : ' in ' + cat);
+    }
+  });
+})();
+</script>
+
+<section class="cta-section"><div class="cta-bg"></div><div class="cta-glow"></div><div class="container" style="position:relative;z-index:2"><div class="cta-box reveal">
+  <div class="eyebrow">Stay Informed</div>
+  <h2>Let's build<br><em style="color:var(--c2);font-style:italic">something great.</em></h2>
+  <p>Book a free consultation — we'll map out a strategy tailored to your business.</p>
+  <div class="cta-btns">
+    <a href="../pages/contact.html" class="btn-fire">Schedule Free Consultation ↗</a>
+    <a href="tel:+919403625528" class="btn-outline">Call Us Today</a>
+  </div>
+</div></div></section>
+
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="f-logo"><img src="../solvix-logo.png" alt="Solvix Strategies"></div>
+        <p class="f-desc">Pune-based consultancy dedicated to empowering businesses with innovative technology, strategic growth consulting, and effective digital solutions.</p>
+        <div class="f-social"><a href="#" class="soc">in</a><a href="#" class="soc">tw</a><a href="#" class="soc">fb</a><a href="#" class="soc">ig</a></div>
+      </div>
+      <div class="footer-col"><h5>Services</h5>
+        <div class="f-svc-group">
+          <div class="f-svc-sub">Solvix Strategies</div>
+          <ul>
+            <li><a href="../pages/services.html">Business Analysis</a></li>
+            <li><a href="../pages/services.html">Brand Design</a></li>
+            <li><a href="../pages/services.html">Content &amp; Marketing</a></li>
+            <li><a href="../pages/services.html">Video Production</a></li>
+          </ul>
+        </div>
+        <div class="f-svc-group">
+          <div class="f-svc-sub">Solvix Tek</div>
+          <ul>
+            <li><a href="../pages/services.html">Product Development</a></li>
+            <li><a href="../pages/services.html">IT Services</a></li>
+            <li><a href="../pages/services.html">R&amp;D</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-col"><h5>Company</h5><ul>
+        <li><a href="../pages/about.html">About Us</a></li>
+        <li><a href="../pages/blog.html">Blog</a></li>
+        <li><a href="../pages/contact.html">Contact</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Contact</h5><ul>
+        <li><a href="mailto:solvixstrategies@gmail.com">solvixstrategies@gmail.com</a></li>
+        <li><a href="tel:+919403625528">+91 94036 25528</a></li>
+        <li><a href="tel:+917387387489">+91 73873 87489</a></li>
+        <li><a href="#">Pune, Maharashtra, India</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p class="f-copy">© Solvix Strategies 2025. All rights reserved.</p>
+      <div class="f-legal"><a href="../pages/privacy.html">Privacy Policy</a><a href="../pages/terms.html">Terms of Service</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

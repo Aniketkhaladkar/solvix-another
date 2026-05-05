@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contact Solvix Strategies — Pune, Maharashtra, India. Reach us by email or phone to schedule a free consultation.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<title>Contact — Solvix Strategies</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<div id="page-transition"></div>
+<canvas id="global3D"></canvas>
+<div id="cur"></div>
+<div id="cur-ring"></div>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="../index.html">Home</a>
+  <a href="../pages/about.html">About Us</a>
+  <a href="../pages/services.html">Services</a>
+  <a href="../pages/blog.html">Blog</a>
+  <a href="../pages/contact.html">Contact</a>
+</div>
+
+<nav id="nav">
+  <a href="../index.html" class="logo"><img src="../solvix-logo.png" alt="Solvix Strategies"></a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../pages/about.html">About Us</a></li>
+    <li><a href="../pages/services.html">Services</a></li>
+    <li><a href="../pages/blog.html">Blog</a></li>
+    <li><a href="../pages/contact.html" class="cta-nav active-link">Contact →</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- CONTACT — RICH HERO -->
+<section class="contact-hero">
+  <div class="contact-hero-bg"></div>
+  <div class="contact-hero-inner">
+    <div class="ch-breadcrumb">
+      <a href="../index.html">Home</a>
+      <span class="sep">›</span>
+      <span class="now">Contact</span>
+    </div>
+
+    <div class="ch-grid">
+      <!-- LEFT — content -->
+      <div class="ch-left reveal">
+        <div class="ch-eyebrow">Get In Touch — Let's Build Together</div>
+        <h1 class="ch-title">A short message. <em>A real reply.</em><br>That's how it starts.</h1>
+        <p class="ch-lead">Tell us about your project, your stage, your stuck point — anything from a quick question to a full RFP. A senior specialist replies within 24 hours, weekends included. No bots, no qualification gauntlet.</p>
+
+        <div class="ch-expect">
+          <div class="ch-expect-label">What to expect</div>
+          <ul>
+            <li>Reply within 24 hours from a real specialist — not a sales rep</li>
+            <li>30-minute discovery call — no commitment, no pressure</li>
+            <li>Honest scope, timeline and cost assessment up front</li>
+          </ul>
+        </div>
+
+        <div class="ch-btns">
+          <a href="#contactForm" class="btn-fire">Send a Message ↗</a>
+          <a href="tel:+919403625528" class="btn-outline">Call Now</a>
+        </div>
+      </div>
+
+      <!-- RIGHT — availability card -->
+      <div class="ch-right reveal rd1">
+        <div class="ch-card">
+          <div class="ch-status-row">
+            <span class="ch-status-dot"></span>
+            <span class="ch-status-label">Currently Online</span>
+          </div>
+          <h3>We're available right now</h3>
+          <p>Mon — Sun · 09:00 – 17:00 IST. Average reply time: under 4 hours during working hours, within 24 hours always.</p>
+          <div class="ch-quick-actions">
+            <a href="mailto:solvixsm@gmail.com" class="ch-quick-btn">
+              <span class="ch-quick-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span>
+              <span class="ch-quick-l">solvixsm@gmail.com</span>
+              <span class="ch-quick-arr">→</span>
+            </a>
+            <a href="tel:+919403625528" class="ch-quick-btn">
+              <span class="ch-quick-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+              <span class="ch-quick-l">+91 94036 25528</span>
+              <span class="ch-quick-arr">→</span>
+            </a>
+            <a href="tel:+917387387489" class="ch-quick-btn">
+              <span class="ch-quick-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+              <span class="ch-quick-l">+91 90673 55955</span>
+              <span class="ch-quick-arr">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTACT METHODS STRIP -->
+    <div class="ch-methods reveal">
+      <div class="ch-method">
+        <span class="ch-method-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span>
+        <span class="ch-method-tag">Email</span>
+        <div class="ch-method-v"><a href="mailto:solvixstrategies@gmail.com">solvixstrategies<br>@gmail.com</a></div>
+        <div class="ch-method-l">Reply within 24 hours</div>
+      </div>
+      <div class="ch-method">
+        <span class="ch-method-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+        <span class="ch-method-tag">Phone</span>
+        <div class="ch-method-v"><a href="tel:+919403625528">+91 94036 25528</a></div>
+        <div class="ch-method-l"><a href="tel:+917387387489" style="color:inherit;text-decoration:none;">+91 73873 87489</a></div>
+      </div>
+      <div class="ch-method">
+        <span class="ch-method-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+        <span class="ch-method-tag">Visit</span>
+        <div class="ch-method-v">Pune, Maharashtra</div>
+        <div class="ch-method-l">India — clients served globally</div>
+      </div>
+      <div class="ch-method">
+        <span class="ch-method-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>
+        <span class="ch-method-tag">Working Hours</span>
+        <div class="ch-method-v">Mon — Sun</div>
+        <div class="ch-method-l">09:00 – 17:00 IST</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM SECTION -->
+<section class="contact-form-section">
+  <div class="container">
+    <div class="cfs-grid">
+      <!-- LEFT — promise panel -->
+      <div class="cfs-side reveal">
+        <div class="eyebrow">Send a Message</div>
+        <h2 class="s-title">Tell us about <span class="accent">your project.</span></h2>
+        <p>A quick brief, a detailed RFP, or a fuzzy "what should we do?" — all welcome. The more context you give, the more useful the first reply will be.</p>
+
+        <div class="cfs-promise">
+          <span class="cfs-promise-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
+          <div>
+            <div class="cfs-promise-title">First reply in &lt; 24 hours</div>
+            <div class="cfs-promise-sub">From a senior specialist, not an SDR running a script.</div>
+          </div>
+        </div>
+        <div class="cfs-promise">
+          <span class="cfs-promise-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+          <div>
+            <div class="cfs-promise-title">Your details stay private</div>
+            <div class="cfs-promise-sub">No automated email sequences, no ad retargeting, no list trading.</div>
+          </div>
+        </div>
+        <div class="cfs-promise">
+          <span class="cfs-promise-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <div>
+            <div class="cfs-promise-title">Honest scope assessment</div>
+            <div class="cfs-promise-sub">If we're not the right fit for your project, we'll say so and point you somewhere better.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT — form -->
+      <div class="contact-form-wrap" id="contactForm">
+        <h3>Send us a message</h3>
+        <p>Fill the form below — we'll get back within 24 hours.</p>
+        <form id="contactFormEl" onsubmit="return false;">
+          <div class="form-row">
+            <div class="form-group"><label>First Name</label><input type="text" name="fname" placeholder="Your first name" required></div>
+            <div class="form-group"><label>Last Name</label><input type="text" name="lname" placeholder="Your last name" required></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label>Email</label><input type="email" name="email" placeholder="you@example.com" required></div>
+            <div class="form-group"><label>Phone</label><input type="tel" name="phone" placeholder="+91 00000 00000"></div>
+          </div>
+          <div class="form-group"><label>Subject</label><select name="subject">
+            <option>General Inquiry</option>
+            <optgroup label="Solvix Strategies">
+              <option>Business Analysis</option>
+              <option>Brand Design</option>
+              <option>Content &amp; Marketing</option>
+              <option>Video Production</option>
+            </optgroup>
+            <optgroup label="Solvix Tek">
+              <option>Product Development</option>
+              <option>IT Services</option>
+              <option>R&amp;D</option>
+            </optgroup>
+          </select></div>
+          <div class="form-group"><label>Message</label><textarea name="message" placeholder="Tell us about your project — stage, budget range, timeline, team. The more context, the better the first reply." required></textarea></div>
+          <button type="submit" class="form-submit">Send Message ↗</button>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <div class="tick">✓</div>
+          <h4>Message Sent</h4>
+          <p>Thanks for reaching out — we'll respond within 24 hours.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP SECTION -->
+<section class="contact-map">
+  <div class="container">
+    <div class="cms-head reveal">
+      <div class="cms-text">
+        <div class="eyebrow">Visit Us</div>
+        <h2 class="s-title">Pune, <span class="accent">Maharashtra.</span></h2>
+        <p>Drop by — coffee's on us. Or schedule a video call from anywhere in the world.</p>
+      </div>
+      <a href="tel:+919403625528" class="btn-fire">Schedule a Call ↗</a>
+    </div>
+    <div class="map-embed">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15135.28!2d73.8567!3d18.5204!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bf2e67461101%3A0x828d43bf9d9ee343!2sPune!5e0!3m2!1sen!2sin" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="f-logo"><img src="../solvix-logo.png" alt="Solvix Strategies"></div>
+        <p class="f-desc">Pune-based consultancy dedicated to empowering businesses with innovative technology, strategic growth consulting, and effective digital solutions.</p>
+        <div class="f-social"><a href="#" class="soc">in</a><a href="#" class="soc">tw</a><a href="#" class="soc">fb</a><a href="#" class="soc">ig</a></div>
+      </div>
+      <div class="footer-col"><h5>Services</h5>
+        <div class="f-svc-group">
+          <div class="f-svc-sub">Solvix Strategies</div>
+          <ul>
+            <li><a href="../pages/services.html">Business Analysis</a></li>
+            <li><a href="../pages/services.html">Brand Design</a></li>
+            <li><a href="../pages/services.html">Content &amp; Marketing</a></li>
+            <li><a href="../pages/services.html">Video Production</a></li>
+          </ul>
+        </div>
+        <div class="f-svc-group">
+          <div class="f-svc-sub">Solvix Tek</div>
+          <ul>
+            <li><a href="../pages/services.html">Product Development</a></li>
+            <li><a href="../pages/services.html">IT Services</a></li>
+            <li><a href="../pages/services.html">R&amp;D</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-col"><h5>Company</h5><ul>
+        <li><a href="../pages/about.html">About Us</a></li>
+        <li><a href="../pages/blog.html">Blog</a></li>
+        <li><a href="../pages/contact.html">Contact</a></li>
+      </ul></div>
+      <div class="footer-col"><h5>Contact</h5><ul>
+        <li><a href="mailto:solvixstrategies@gmail.com">solvixstrategies@gmail.com</a></li>
+        <li><a href="tel:+919403625528">+91 94036 25528</a></li>
+        <li><a href="tel:+917387387489">+91 73873 87489</a></li>
+        <li><a href="#">Pune, Maharashtra, India</a></li>
+      </ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p class="f-copy">© Solvix Strategies 2025. All rights reserved.</p>
+      <div class="f-legal"><a href="../pages/privacy.html">Privacy Policy</a><a href="../pages/terms.html">Terms of Service</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const form = document.getElementById('contactFormEl');
+  const success = document.getElementById('formSuccess');
+  if (!form || !success) return;
+
+  const submitBtn = form.querySelector('.form-submit');
+  const originalText = submitBtn ? submitBtn.textContent : '';
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending...';
+    }
+
+    const data = new FormData(form);
+    const payload = {
+      first_name: (data.get('fname') || '').trim(),
+      last_name: (data.get('lname') || '').trim(),
+      email: (data.get('email') || '').trim(),
+      phone: (data.get('phone') || '').trim(),
+      service: (data.get('subject') || '').trim(),
+      message: (data.get('message') || '').trim()
+    };
+
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      const json = await res.json().catch(() => ({}));
+
+      if (res.ok && json.success) {
+        form.style.display = 'none';
+        success.style.display = 'block';
+      } else {
+        alert(json.error || 'Something went wrong. Please email us at solvixstrategies@gmail.com.');
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalText;
+        }
+      }
+    } catch (err) {
+      alert('Network error. The site needs to be running on the server (node server.js) for the form to work. Email us at solvixstrategies@gmail.com instead.');
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalText;
+      }
+    }
+  });
+})();
+</script>
+<script src="../js/data.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>
